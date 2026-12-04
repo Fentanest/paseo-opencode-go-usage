@@ -1,0 +1,8 @@
+{
+  "id": "paseo-opencode-go-usage",
+  "name": "OpenCode Go usage (multi-account)",
+  "description": "Shows 5-hour, weekly and monthly usage for every OpenCode Go key registered in OpenCode",
+  "requirements": {
+    "paseo": ">=0.16.2"
+  }
+}

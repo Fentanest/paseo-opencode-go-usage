@@ -1,0 +1,3 @@
+Shows OpenCode Go usage for every Go API key registered in OpenCode, not only the default one. Each key appears as its own account in Paseo's usage view with 5-hour, weekly and monthly percentages, reset times, and whether it is the account OpenCode currently uses.
+
+The daemon runs `opencode auth export` to find credentials whose integration is `opencode-go`, then calls `https://opencode.ai/inference/go/v1/usage` with each key. Keys stay in the plugin process; only the last four characters are shown. Requires the OpenCode CLI on the daemon machine, either at `~/.opencode/bin/opencode` or on `PATH`.
